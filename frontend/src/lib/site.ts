@@ -4,14 +4,14 @@ export const siteURL = (
 
 export const siteName = "waktunya";
 
-export const siteTitle = "waktunya — Hitung mundur acara online gratis";
+export const siteTitle = "waktunya — Hitung mundur acara online, segera hadir";
 
 export const siteDescription =
-  "Buat halaman hitung mundur untuk webinar, peluncuran produk, flash sale, ulang tahun, dan momen penting lainnya. Gratis, tanpa daftar akun, siap dibagikan atau dipasang di website. Part of bikinevents.com.";
+  "waktunya masih dalam tahap uji coba dan segera hadir. Coba buat halaman hitung mundur untuk webinar, peluncuran produk, flash sale, ulang tahun, dan momen penting lainnya. Gratis hanya selama masa uji coba, tanpa daftar akun, siap dibagikan atau dipasang di website. Part of bikinevents.com.";
 
 export const ogImage = {
   url: "/og-image.png",
   width: 1200,
   height: 630,
-  alt: "waktunya — hitung mundur acara online gratis, part of bikinevents",
+  alt: "waktunya — hitung mundur acara online, segera hadir, part of bikinevents",
 };

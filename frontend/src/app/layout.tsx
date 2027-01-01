@@ -36,11 +36,6 @@ const structuredData = {
       applicationCategory: "UtilitiesApplication",
       operatingSystem: "Any",
       inLanguage: "id-ID",
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "IDR",
-      },
       publisher: { "@id": `${siteURL}/#organization` },
     },
   ],
@@ -59,7 +54,7 @@ export const metadata: Metadata = {
     "waktunya.bikinevents.com",
     "hitung mundur online",
     "countdown online",
-    "countdown gratis",
+    "uji coba countdown",
     "hitung mundur acara",
     "countdown event",
     "countdown webinar",
@@ -95,14 +90,14 @@ export const metadata: Metadata = {
     siteName,
     title: siteTitle,
     description:
-      "Countdown cantik untuk peluncuran, webinar, flash sale, atau momen apa pun yang layak ditunggu. Gratis, tanpa daftar akun, bisa dibagikan atau dipasang di website.",
+      "waktunya masih tahap uji coba dan segera hadir. Coba countdown cantik untuk peluncuran, webinar, flash sale, atau momen apa pun yang layak ditunggu. Gratis hanya selama masa uji coba.",
     images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: siteTitle,
     description:
-      "Countdown cantik untuk peluncuran, webinar, flash sale, atau momen apa pun yang layak ditunggu. Gratis, tanpa daftar akun.",
+      "waktunya masih tahap uji coba dan segera hadir. Coba countdown cantik untuk peluncuran, webinar, flash sale, atau momen apa pun yang layak ditunggu. Gratis hanya selama masa uji coba.",
     images: [
       {
         url: ogImage.url,

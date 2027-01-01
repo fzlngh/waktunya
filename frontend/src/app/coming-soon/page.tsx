@@ -7,12 +7,12 @@ import { ogImage } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Segera hadir",
   description:
-    "Kenalan dengan waktunya, countdown untuk setiap momen penting. Buat halaman hitung mundur acara online gratis, siap dibagikan atau dipasang di website. Part of bikinevents.com.",
+    "Kenalan dengan waktunya, countdown untuk setiap momen penting yang segera hadir. Saat ini tersedia uji coba gratis untuk membuat halaman hitung mundur acara yang siap dibagikan atau dipasang di website. Part of bikinevents.com.",
   keywords: [
     "waktunya",
     "coming soon waktunya",
     "countdown acara online",
-    "hitung mundur gratis",
+    "uji coba hitung mundur",
     "bikinevents",
   ],
   alternates: {
@@ -25,14 +25,14 @@ export const metadata: Metadata = {
     siteName: "waktunya",
     title: "Segera hadir — waktunya",
     description:
-      "Kenalan dengan waktunya, countdown untuk setiap momen penting. Buat halaman hitung mundur acara online gratis.",
+      "waktunya segera hadir. Kenalan dengan countdown untuk setiap momen penting dan coba uji coba gratisnya.",
     images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Segera hadir — waktunya",
     description:
-      "Kenalan dengan waktunya, countdown untuk setiap momen penting. Buat halaman hitung mundur acara online gratis.",
+      "waktunya segera hadir. Kenalan dengan countdown untuk setiap momen penting dan coba uji coba gratisnya.",
     images: [
       {
         url: ogImage.url,
@@ -125,7 +125,7 @@ export default function ComingSoonPage() {
         <div className="showcase-leaf leaf-one" />
         <div className="showcase-leaf leaf-two" />
         <div className="showcase-title">
-          <span>KENALAN DENGAN WAKTUNYA</span>
+          <span>KENALAN DENGAN WAKTUNYA · UJI COBA GRATIS</span>
           <h1>COUNTDOWN &<br />EVENT PAGE<br />BUAT MOMENMU</h1>
           <p>Setiap momen besar punya hitung mundurnya.</p>
         </div>
@@ -141,14 +141,14 @@ export default function ComingSoonPage() {
             </article>
           ))}
         </div>
-        <div className="showcase-note">UNTUK ACARA, PELUNCURAN, DAN HAL YANG LAYAK DITUNGGU.</div>
+        <div className="showcase-note">SEGERA HADIR · UJI COBA GRATIS UNTUK ACARA, PELUNCURAN, DAN HAL YANG LAYAK DITUNGGU.</div>
       </section>
 
       <footer className="showcase-footer">
         <Link aria-label="waktunya, beranda" className="brand showcase-brand" href="/">
           <WaktunyaLogo idPrefix="cs-foot" />
         </Link>
-        <Link className="showcase-cta" href="/#buat">Coba buat countdown</Link>
+        <Link className="showcase-cta" href="/#buat">Coba uji coba gratis</Link>
         <span className="showcase-parent">Part of bikinevents.com</span>
         <a href="https://dhiyaa-fazila.my.id/portofolio" target="_blank" rel="noopener noreferrer">
           CREATED BY <strong>PAJIL.DEV</strong>

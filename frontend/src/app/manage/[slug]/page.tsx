@@ -105,7 +105,7 @@ export default function ManagePage({ params }: { params: Promise<{ slug: string 
           <div className="section-index">PENGELOLAAN ACARA</div>
           <h1>{timer.title}</h1>
           <p>Dibuat {formattedDate(timer.created_at)}</p>
-          <div className="status-pill">{timer.is_pro ? "FITUR TAMBAHAN AKTIF" : "GRATIS"}</div>
+          <div className="status-pill">{timer.is_pro ? "FITUR TAMBAHAN AKTIF" : "UJI COBA GRATIS"}</div>
           <div className="sidebar-tip">Link ini bersifat pribadi. Simpan baik-baik agar hanya kamu yang bisa mengelola countdown.</div>
         </aside>
         <div className="manage-main">

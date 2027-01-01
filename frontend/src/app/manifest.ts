@@ -3,7 +3,7 @@ import { siteDescription, siteName } from "@/lib/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "waktunya — Hitung mundur acara online gratis",
+    name: "waktunya — Hitung mundur acara online, segera hadir",
     short_name: siteName,
     description: siteDescription,
     start_url: "/",

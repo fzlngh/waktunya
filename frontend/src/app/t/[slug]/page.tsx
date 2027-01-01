@@ -8,7 +8,7 @@ type Props = { params: Promise<{ slug: string }> };
 const fallbackMetadata: Metadata = {
   title: "Countdown",
   description:
-    "Lihat hitung mundur acara di waktunya. Buat halaman hitung mundur gratis untuk momen pentingmu.",
+    "Lihat hitung mundur acara di waktunya, layanan hitung mundur yang segera hadir. Saat ini tersedia uji coba gratis untuk momen pentingmu.",
   alternates: {
     canonical: "/",
   },
@@ -18,14 +18,14 @@ const fallbackMetadata: Metadata = {
     siteName: "waktunya",
     title: "Countdown — waktunya",
     description:
-      "Lihat hitung mundur acara di waktunya. Buat halaman hitung mundur gratis untuk momen pentingmu.",
+      "Lihat hitung mundur acara di waktunya, layanan hitung mundur yang segera hadir. Saat ini tersedia uji coba gratis untuk momen pentingmu.",
     images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Countdown — waktunya",
     description:
-      "Lihat hitung mundur acara di waktunya. Buat halaman hitung mundur gratis untuk momen pentingmu.",
+      "Lihat hitung mundur acara di waktunya, layanan hitung mundur yang segera hadir. Saat ini tersedia uji coba gratis untuk momen pentingmu.",
     images: [
       {
         url: ogImage.url,

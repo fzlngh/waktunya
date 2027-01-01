@@ -148,14 +148,14 @@ export default function Home() {
 
         <section className="hero wrap">
           <div className="hero-copy">
-            <div className="eyebrow">MOMEN BESAR DIMULAI DARI SINI</div>
+            <div className="eyebrow">UJI COBA GRATIS · SEGERA HADIR</div>
             <h1>Bikin semua orang<br /><em>ikut menunggu.</em></h1>
             <p className="hero-lead">
               Countdown cantik untuk peluncuran, webinar, flash sale, atau apa pun yang layak ditunggu.
             </p>
             <div className="social-proof">
               <span className="hero-note-mark">•</span>
-              <span>Part of bikinevents.com · Satu tautan untuk dibagikan.</span>
+              <span>Part of bikinevents.com · Masih tahap uji coba, segera hadir.</span>
             </div>
           </div>
           <div className={`floating-card theme-${theme}`}>
@@ -174,7 +174,7 @@ export default function Home() {
             <div className="section-index">01 / MULAI DARI SINI</div>
             <h2>Momen apa<br />yang kamu tunggu?</h2>
             <p>Isi detailnya, pilih suasananya, lalu bagikan tautan countdown-mu ke semua orang.</p>
-            <div className="trust-note"><span>✦</span> Gratis. Tanpa perlu daftar akun.</div>
+            <div className="trust-note"><span>✦</span> Uji coba gratis sementara. Layanan penuh segera hadir.</div>
           </div>
           <div className="form-card">
             {created ? (
@@ -222,9 +222,9 @@ export default function Home() {
                 </div>
                 {error && <div className="error-message" role="alert">{error}</div>}
                 <button className="button button-dark create-button" disabled={busy}>
-                  {busy ? "Sedang menyiapkan..." : "Buat countdown gratis"}
+                  {busy ? "Sedang menyiapkan..." : "Mulai uji coba gratis"}
                 </button>
-                <p className="form-footnote">Dengan melanjutkan, kamu menyetujui ketentuan penggunaan kami.</p>
+                <p className="form-footnote">Dengan melanjutkan, kamu menyetujui ketentuan penggunaan kami. Saat ini masih tahap uji coba gratis dan segera hadir.</p>
               </form>
             )}
           </div>
