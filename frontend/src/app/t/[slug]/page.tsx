@@ -11,12 +11,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       cache: "no-store",
     });
     if (!response.ok) {
-      return { title: "Countdown | waktunya.bikinevent.site" };
+      return { title: "Countdown | waktunya.bikinevents.com" };
     }
     const timer = (await response.json()) as Timer;
     const description = timer.description || `Hitung mundur menuju ${timer.title}.`;
     return {
-      title: `${timer.title} | waktunya.bikinevent.site`,
+      title: `${timer.title} | waktunya.bikinevents.com`,
       description,
       openGraph: {
         title: timer.title,
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   } catch (error) {
     console.error("Countdown metadata could not be loaded:", error);
-    return { title: "Countdown | waktunya.bikinevent.site" };
+    return { title: "Countdown | waktunya.bikinevents.com" };
   }
 }
 

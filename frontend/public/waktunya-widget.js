@@ -4,7 +4,7 @@
 
   var slug = script.getAttribute("data-slug");
   if (!slug) {
-    console.error("waktunya.bikinevent.site: tambahkan atribut data-slug pada script widget.");
+    console.error("waktunya.bikinevents.com: tambahkan atribut data-slug pada script widget.");
     return;
   }
 

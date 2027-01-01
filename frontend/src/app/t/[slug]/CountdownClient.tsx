@@ -69,7 +69,7 @@ export default function CountdownClient({ slug }: { slug: string }) {
 
   return (
     <main className={`public-page theme-${timer.theme}`}>
-      <nav className="public-nav"><Link className="brand" href="/"><span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevent.site</span></Link><div className="public-nav-actions"><ModeToggle /><button className="share-button" onClick={copyLink}>{copied ? "Tersalin ✓" : "Bagikan"}</button></div></nav>
+      <nav className="public-nav"><Link className="brand" href="/"><span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span></Link><div className="public-nav-actions"><ModeToggle /><button className="share-button" onClick={copyLink}>{copied ? "Tersalin ✓" : "Bagikan"}</button></div></nav>
       <section className="public-content">
         <div className="public-kicker"><span className="live-dot" /> {ended ? "MOMENNYA TIBA" : "SEBUAH MOMEN SEDANG MENDEKAT"}</div>
         <h1>{timer.title}</h1>

@@ -121,7 +121,7 @@ export default function Home() {
       <nav className="topbar wrap">
         <Link className="brand" href="/">
           <span className="brand-mark" aria-hidden="true" />
-          waktunya          <span className="brand-dot">.bikinevent.site</span>
+          waktunya          <span className="brand-dot">.bikinevents.com</span>
         </Link>
         <button
           className="menu-toggle"
@@ -150,14 +150,14 @@ export default function Home() {
           </p>
           <div className="social-proof">
             <span className="hero-note-mark">•</span>
-            <span>Satu tautan untuk dibagikan. Satu momen untuk ditunggu.</span>
+            <span>Part of bikinevents.com · Satu tautan untuk dibagikan.</span>
           </div>
         </div>
         <div className={`floating-card theme-${theme}`}>
           <span className="card-kicker">HITUNG MUNDUR DIMULAI</span>
           <h2>{title || "Kejutan besar sedang disiapkan"}</h2>
           <MiniCountdown target={target} />
-          <div className="card-footer">Dibuat dengan <b>♥</b> di waktunya.bikinevent.site</div>
+          <div className="card-footer">Dibuat dengan <b>♥</b> di waktunya.bikinevents.com</div>
         </div>
         <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
       </section>
@@ -260,13 +260,13 @@ export default function Home() {
           </article>
           <div className="embed-guide-code">
             <span>CONTOH KODE POPUP</span>
-            <code>{'<script src="https://waktunya.bikinevent.site/waktunya-widget.js" data-slug="slug-event"></script>'}</code>
+            <code>{'<script src="https://waktunya.bikinevents.com/waktunya-widget.js" data-slug="slug-event"></script>'}</code>
             <small>Kode yang disalin otomatis memakai alamat website dan slug event milikmu.</small>
           </div>
         </div>
       </section>
 
-      <footer className="footer wrap"><Link className="brand" href="/"><span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevent.site</span></Link><span>Part of bikinevent.site</span><a className="home-creator" href="https://dhiyaa-fazila.my.id/portofolio" target="_blank" rel="noopener noreferrer">Created by pajil.dev</a></footer>
+      <footer className="footer wrap"><Link className="brand" href="/"><span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span></Link><span>Part of bikinevents.com</span><a className="home-creator" href="https://dhiyaa-fazila.my.id/portofolio" target="_blank" rel="noopener noreferrer">Created by pajil.dev</a></footer>
     </main>
   );
 }

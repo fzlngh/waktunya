@@ -1,8 +1,8 @@
-# waktunya.bikinevent.site
+# waktunya.bikinevents.com
 
 **Jadikan momen yang ditunggu terasa lebih dekat.** Buat countdown acara yang rapi, bagikan lewat satu tautan, atau pasang langsung di website. Tidak perlu membuat akun untuk mulai.
 
-**Part of bikinevent.site**
+**Part of bikinevents.com**
 
 ## Kenapa waktunya?
 
@@ -28,7 +28,7 @@ Kode embed menggunakan alamat origin yang sedang dibuka. Contoh script popup:
 
 ```html
 <script
-  src="https://waktunya.bikinevent.site/waktunya-widget.js"
+  src="https://waktunya.bikinevents.com/waktunya-widget.js"
   data-slug="slug-acara"
   data-label="Lihat hitung mundur">
 </script>
@@ -38,7 +38,7 @@ Untuk tampilan inline, gunakan iframe:
 
 ```html
 <iframe
-  src="https://waktunya.bikinevent.site/embed/slug-acara"
+  src="https://waktunya.bikinevents.com/embed/slug-acara"
   title="Countdown acara"
   width="100%"
   height="240"

@@ -48,7 +48,7 @@ export function EmbedCountdown({ slug }: { slug: string }) {
     return (
       <main className="embed-page">
         <p>Countdown tidak ditemukan.</p>
-        <a href="https://waktunya.bikinevent.site" target="_blank" rel="noreferrer">waktunya.bikinevent.site</a>
+        <a href="https://waktunya.bikinevents.com" target="_blank" rel="noreferrer">waktunya.bikinevents.com</a>
       </main>
     );
   }
@@ -59,8 +59,8 @@ export function EmbedCountdown({ slug }: { slug: string }) {
   const ended = parts.every((part) => part === 0);
   return (
     <main className={`embed-page theme-${timer.theme}`}>
-      <a className="brand embed-brand" href="https://waktunya.bikinevent.site" target="_blank" rel="noreferrer">
-        <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevent.site</span>
+      <a className="brand embed-brand" href="https://waktunya.bikinevents.com" target="_blank" rel="noreferrer">
+        <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
       </a>
       <span className="embed-kicker">{ended ? "MOMENNYA TIBA" : "HITUNG MUNDUR"}</span>
       <h1>{timer.title}</h1>

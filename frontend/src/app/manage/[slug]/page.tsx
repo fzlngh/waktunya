@@ -92,7 +92,7 @@ export default function ManagePage({ params }: { params: Promise<{ slug: string 
     <main className="manage-page">
       <nav className="manage-nav">
         <Link className="brand" href="/">
-          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevent.site</span>
+          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
         </Link>
         <Link className="button button-outline" href={`/t/${slug}`} target="_blank">Lihat halaman</Link>
         <ModeToggle />

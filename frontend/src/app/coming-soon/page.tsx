@@ -3,9 +3,9 @@ import Link from "next/link";
 import ModeToggle from "../ModeToggle";
 
 export const metadata: Metadata = {
-  title: "waktunya.bikinevent.site | Segera hadir",
+  title: "waktunya.bikinevents.com | Segera hadir",
   description:
-    "Kenalan dengan waktunya.bikinevent.site, countdown untuk setiap momen penting. Part of bikinevent.site.",
+    "Kenalan dengan waktunya.bikinevents.com, countdown untuk setiap momen penting. Part of bikinevents.com.",
 };
 
 const screens = [
@@ -21,11 +21,11 @@ const screens = [
 
 function PhonePreview() {
   return (
-    <div className="showcase-phone" aria-label="Pratinjau aplikasi waktunya.bikinevent.site">
+    <div className="showcase-phone" aria-label="Pratinjau aplikasi waktunya.bikinevents.com">
       <div className="phone-island"><span /></div>
       <div className="phone-screen">
         <div className="phone-status"><span>9:41</span><span>● ● ▰</span></div>
-        <div className="phone-brand">waktunya<span>.bikinevent.site</span></div>
+        <div className="phone-brand">waktunya<span>.bikinevents.com</span></div>
         <span className="brand-mark phone-mark" aria-hidden="true" />
         <span className="phone-kicker">SEBUAH MOMEN AKAN TIBA</span>
         <h2>Peluncuran<br /><em>koleksi baru.</em></h2>
@@ -74,7 +74,7 @@ export default function ComingSoonPage() {
     <main className="showcase-page">
       <header className="showcase-nav">
         <Link className="brand showcase-brand" href="/">
-          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevent.site</span>
+          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
         </Link>
         <div className="showcase-nav-actions">
           <Link className="showcase-back" href="/">Kembali ke menu utama</Link>
@@ -107,10 +107,10 @@ export default function ComingSoonPage() {
 
       <footer className="showcase-footer">
         <Link className="brand showcase-brand" href="/">
-          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevent.site</span>
+          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
         </Link>
         <Link className="showcase-cta" href="/#buat">Coba buat countdown</Link>
-        <span className="showcase-parent">Part of bikinevent.site</span>
+        <span className="showcase-parent">Part of bikinevents.com</span>
         <a href="https://dhiyaa-fazila.my.id/portofolio" target="_blank" rel="noopener noreferrer">
           CREATED BY <strong>PAJIL.DEV</strong>
         </a>
