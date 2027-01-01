@@ -4,12 +4,14 @@ import Link from "next/link";
 import { FormEvent, useEffect, useMemo, useState } from "react";
 import { CreatedTimer, apiRequest } from "@/lib/api";
 import ModeToggle from "./ModeToggle";
+import WaktunyaLogo from "./WaktunyaLogo";
+import { LeafBranch } from "./Decorations";
 
 const themes = [
-  { id: "dark", label: "Malam", swatch: "#15173d" },
-  { id: "light", label: "Siang", swatch: "#f0f1f6" },
-  { id: "blue", label: "Biru", swatch: "#3036d9" },
-  { id: "red", label: "Merah", swatch: "#c93735" },
+  { id: "dark", label: "Malam", swatch: "#3a2c22" },
+  { id: "light", label: "Siang", swatch: "#f4ecd8" },
+  { id: "blue", label: "Teal", swatch: "#3f5a63" },
+  { id: "red", label: "Terakota", swatch: "#9e4e3d" },
 ] as const;
 
 function defaultDate() {
@@ -118,11 +120,14 @@ export default function Home() {
 
   return (
     <main>
-      <nav className="topbar wrap">
-        <Link className="brand" href="/">
-          <span className="brand-mark" aria-hidden="true" />
-          waktunya          <span className="brand-dot">.bikinevents.com</span>
-        </Link>
+      <div className="hero-shell">
+        <LeafBranch className="hero-leaf hero-leaf-left" />
+        <LeafBranch className="hero-leaf hero-leaf-bottom" />
+        <LeafBranch className="hero-leaf hero-leaf-top" />
+        <nav className="topbar wrap">
+          <Link aria-label="waktunya, beranda" className="brand" href="/">
+            <WaktunyaLogo idPrefix="home-nav" />
+          </Link>
         <button
           className="menu-toggle"
           type="button"
@@ -133,34 +138,35 @@ export default function Home() {
         >
           <span /><span /><span />
         </button>
-        <div id="home-navigation" className={`home-nav-links${mobileMenuOpen ? " is-open" : ""}`}>
-          <a className="nav-link" href="#cara-kerja" onClick={() => setMobileMenuOpen(false)}>Cara kerja</a>
-          <a className="nav-link" href="#pasang-di-website" onClick={() => setMobileMenuOpen(false)}>Pasang di website</a>
-          <Link className="nav-link" href="/coming-soon" onClick={() => setMobileMenuOpen(false)}>Coming soon</Link>
-          <ModeToggle />
-        </div>
-      </nav>
-
-      <section className="hero wrap">
-        <div className="hero-copy">
-          <div className="eyebrow">MOMEN BESAR DIMULAI DARI SINI</div>
-          <h1>Bikin semua orang<br /><em>ikut menunggu.</em></h1>
-          <p className="hero-lead">
-            Countdown cantik untuk peluncuran, webinar, flash sale, atau apa pun yang layak ditunggu.
-          </p>
-          <div className="social-proof">
-            <span className="hero-note-mark">•</span>
-            <span>Part of bikinevents.com · Satu tautan untuk dibagikan.</span>
+          <div id="home-navigation" className={`home-nav-links${mobileMenuOpen ? " is-open" : ""}`}>
+            <a className="nav-link" href="#cara-kerja" onClick={() => setMobileMenuOpen(false)}>Cara kerja</a>
+            <a className="nav-link" href="#pasang-di-website" onClick={() => setMobileMenuOpen(false)}>Pasang di website</a>
+            <Link className="nav-link" href="/coming-soon" onClick={() => setMobileMenuOpen(false)}>Coming soon</Link>
+            <ModeToggle />
           </div>
-        </div>
-        <div className={`floating-card theme-${theme}`}>
-          <span className="card-kicker">HITUNG MUNDUR DIMULAI</span>
-          <h2>{title || "Kejutan besar sedang disiapkan"}</h2>
-          <MiniCountdown target={target} />
-          <div className="card-footer">Dibuat dengan <b>♥</b> di waktunya.bikinevents.com</div>
-        </div>
-        <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
-      </section>
+        </nav>
+
+        <section className="hero wrap">
+          <div className="hero-copy">
+            <div className="eyebrow">MOMEN BESAR DIMULAI DARI SINI</div>
+            <h1>Bikin semua orang<br /><em>ikut menunggu.</em></h1>
+            <p className="hero-lead">
+              Countdown cantik untuk peluncuran, webinar, flash sale, atau apa pun yang layak ditunggu.
+            </p>
+            <div className="social-proof">
+              <span className="hero-note-mark">•</span>
+              <span>Part of bikinevents.com · Satu tautan untuk dibagikan.</span>
+            </div>
+          </div>
+          <div className={`floating-card theme-${theme}`}>
+            <span className="card-kicker">HITUNG MUNDUR DIMULAI</span>
+            <h2>{title || "Kejutan besar sedang disiapkan"}</h2>
+            <MiniCountdown target={target} />
+            <div className="card-footer">Dibuat dengan <b>♥</b> di waktunya.bikinevents.com</div>
+          </div>
+          <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
+        </section>
+      </div>
 
       <section className="builder-section" id="buat">
         <div className="wrap builder-grid">
@@ -266,7 +272,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="footer wrap"><Link className="brand" href="/"><span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span></Link><span>Part of bikinevents.com</span><a className="home-creator" href="https://dhiyaa-fazila.my.id/portofolio" target="_blank" rel="noopener noreferrer">Created by pajil.dev</a></footer>
+      <footer className="footer wrap"><Link aria-label="waktunya, beranda" className="brand" href="/"><WaktunyaLogo idPrefix="home-foot" /></Link><span>Part of bikinevents.com</span><a className="home-creator" href="https://dhiyaa-fazila.my.id/portofolio" target="_blank" rel="noopener noreferrer">Created by pajil.dev</a></footer>
     </main>
   );
 }

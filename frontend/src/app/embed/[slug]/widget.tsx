@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Timer, apiRequest } from "@/lib/api";
+import WaktunyaLogo from "../../WaktunyaLogo";
 
 function remainingParts(target: string) {
   const difference = Math.max(0, new Date(target).getTime() - Date.now());
@@ -59,8 +60,8 @@ export function EmbedCountdown({ slug }: { slug: string }) {
   const ended = parts.every((part) => part === 0);
   return (
     <main className={`embed-page theme-${timer.theme}`}>
-      <a className="brand embed-brand" href="https://waktunya.bikinevents.com" target="_blank" rel="noreferrer">
-        <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
+      <a aria-label="waktunya, buka situs" className="brand embed-brand" href="https://waktunya.bikinevents.com" target="_blank" rel="noreferrer">
+        <WaktunyaLogo idPrefix="embed-brand" />
       </a>
       <span className="embed-kicker">{ended ? "MOMENNYA TIBA" : "HITUNG MUNDUR"}</span>
       <h1>{timer.title}</h1>
@@ -84,7 +85,7 @@ export function EmbedCountdown({ slug }: { slug: string }) {
           ))}
         </div>
       )}
-      {!timer.is_pro && <span className="embed-credit">PART OF BIKINEVENT.SITE</span>}
+      {!timer.is_pro && <span className="embed-credit">PART OF BIKINEVENTS.COM</span>}
     </main>
   );
 }

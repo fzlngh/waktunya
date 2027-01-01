@@ -4,6 +4,7 @@ import Link from "next/link";
 import { FormEvent, useEffect, useState } from "react";
 import { API_URL, Timer, apiRequest, formattedDate } from "@/lib/api";
 import ModeToggle from "../../ModeToggle";
+import WaktunyaLogo, { WaktunyaMark } from "../../WaktunyaLogo";
 
 type Transaction = { status: string; payment_url: string };
 export default function ManagePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -84,18 +85,20 @@ export default function ManagePage({ params }: { params: Promise<{ slug: string 
     finally { setBusy(false); }
   }
 
-  if (error && !timer) return <main className="center-state"><h1>Acara tidak ditemukan</h1><p>{error}</p><Link href="/">Kembali ke beranda</Link></main>;
+  if (error && !timer) return <main className="center-state"><WaktunyaMark className="state-mark" idPrefix="manage-error" /><h1>Acara tidak ditemukan</h1><p>{error}</p><Link href="/">Kembali ke beranda</Link></main>;
   if (!timer) return <main className="center-state"><span className="loader" />Memuat pengaturan...</main>;
-  if (!token) return <main className="center-state"><span className="brand-mark" aria-hidden="true" /><h1>Link pengelola diperlukan</h1><p>Buka halaman pengelolaan dari link yang kamu terima saat membuat countdown.</p><Link className="button button-dark" href={`/t/${slug}`}>Lihat countdown</Link></main>;
+  if (!token) return <main className="center-state"><WaktunyaMark className="state-mark" idPrefix="manage-token" /><h1>Link pengelola diperlukan</h1><p>Buka halaman pengelolaan dari link yang kamu terima saat membuat countdown.</p><Link className="button button-dark" href={`/t/${slug}`}>Lihat countdown</Link></main>;
 
   return (
     <main className="manage-page">
       <nav className="manage-nav">
-        <Link className="brand" href="/">
-          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
+        <Link aria-label="waktunya, beranda" className="brand" href="/">
+          <WaktunyaLogo idPrefix="manage-nav" />
         </Link>
-        <Link className="button button-outline" href={`/t/${slug}`} target="_blank">Lihat halaman</Link>
-        <ModeToggle />
+        <div className="manage-nav-actions">
+          <Link className="button button-outline" href={`/t/${slug}`} target="_blank">Lihat halaman</Link>
+          <ModeToggle />
+        </div>
       </nav>
       <div className="manage-layout">
         <aside className="manage-sidebar">
@@ -151,7 +154,7 @@ export default function ManagePage({ params }: { params: Promise<{ slug: string 
             ) : (
               <>
                 <p>Hilangkan watermark, kumpulkan email pengunjung, dan tampilkan tautan aksi saat waktunya tiba.</p>
-                <button className="button button-dark" onClick={upgrade} disabled={busy}>{busy ? "Menyiapkan pembayaran..." : "Aktifkan fitur tambahan"}</button>
+                <button className="button button-gold" onClick={upgrade} disabled={busy}>{busy ? "Menyiapkan pembayaran..." : "Aktifkan fitur tambahan"}</button>
               </>
             )}
           </section>

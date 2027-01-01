@@ -1,11 +1,47 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ModeToggle from "../ModeToggle";
+import WaktunyaLogo, { WaktunyaMark } from "../WaktunyaLogo";
+import { ogImage } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "waktunya.bikinevents.com | Segera hadir",
+  title: "Segera hadir",
   description:
-    "Kenalan dengan waktunya.bikinevents.com, countdown untuk setiap momen penting. Part of bikinevents.com.",
+    "Kenalan dengan waktunya, countdown untuk setiap momen penting. Buat halaman hitung mundur acara online gratis, siap dibagikan atau dipasang di website. Part of bikinevents.com.",
+  keywords: [
+    "waktunya",
+    "coming soon waktunya",
+    "countdown acara online",
+    "hitung mundur gratis",
+    "bikinevents",
+  ],
+  alternates: {
+    canonical: "/coming-soon",
+  },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: "/coming-soon",
+    siteName: "waktunya",
+    title: "Segera hadir — waktunya",
+    description:
+      "Kenalan dengan waktunya, countdown untuk setiap momen penting. Buat halaman hitung mundur acara online gratis.",
+    images: [ogImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Segera hadir — waktunya",
+    description:
+      "Kenalan dengan waktunya, countdown untuk setiap momen penting. Buat halaman hitung mundur acara online gratis.",
+    images: [
+      {
+        url: ogImage.url,
+        alt: ogImage.alt,
+        width: ogImage.width,
+        height: ogImage.height,
+      },
+    ],
+  },
 };
 
 const screens = [
@@ -25,8 +61,11 @@ function PhonePreview() {
       <div className="phone-island"><span /></div>
       <div className="phone-screen">
         <div className="phone-status"><span>9:41</span><span>● ● ▰</span></div>
-        <div className="phone-brand">waktunya<span>.bikinevents.com</span></div>
-        <span className="brand-mark phone-mark" aria-hidden="true" />
+        <div className="phone-brand">
+          <WaktunyaMark className="phone-mark" idPrefix="cs-phone" />
+          <strong>waktunya</strong>
+          <span>part of bikinevents</span>
+        </div>
         <span className="phone-kicker">SEBUAH MOMEN AKAN TIBA</span>
         <h2>Peluncuran<br /><em>koleksi baru.</em></h2>
         <p>Sabtu, 9 Januari<br />09.00 WIB</p>
@@ -38,7 +77,7 @@ function PhonePreview() {
           <div><b>24</b><small>MENIT</small></div>
         </div>
         <div className="phone-share">＋ &nbsp; TAMBAHKAN KE KALENDER</div>
-        <div className="phone-bottom">DIBUAT DENGAN WAKTUNYA.BIKINEVENT.SITE</div>
+        <div className="phone-bottom">DIBUAT DENGAN WAKTUNYA.BIKINEVENTS.COM</div>
       </div>
     </div>
   );
@@ -73,8 +112,8 @@ export default function ComingSoonPage() {
   return (
     <main className="showcase-page">
       <header className="showcase-nav">
-        <Link className="brand showcase-brand" href="/">
-          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
+        <Link aria-label="waktunya, beranda" className="brand showcase-brand" href="/">
+          <WaktunyaLogo idPrefix="cs-nav" />
         </Link>
         <div className="showcase-nav-actions">
           <Link className="showcase-back" href="/">Kembali ke menu utama</Link>
@@ -86,7 +125,7 @@ export default function ComingSoonPage() {
         <div className="showcase-leaf leaf-one" />
         <div className="showcase-leaf leaf-two" />
         <div className="showcase-title">
-          <span>KENALAN DENGAN WAKTUNYA.BIKINEVENT.SITE</span>
+          <span>KENALAN DENGAN WAKTUNYA</span>
           <h1>COUNTDOWN &<br />EVENT PAGE<br />BUAT MOMENMU</h1>
           <p>Setiap momen besar punya hitung mundurnya.</p>
         </div>
@@ -94,7 +133,7 @@ export default function ComingSoonPage() {
         <div className="showcase-gallery">
           {screens.map((screen, index) => (
             <article className="showcase-screen" key={screen.kind}>
-              <div className="screen-topbar"><span className="brand-mark screen-logo" aria-hidden="true" /><span>•••</span></div>
+              <div className="screen-topbar"><WaktunyaMark className="screen-logo" idPrefix={`cs-screen-${index}`} /><span>•••</span></div>
               <div className={`screen-content screen-${screen.kind}`}>
                 <ScreenPreview kind={screen.kind} />
               </div>
@@ -106,8 +145,8 @@ export default function ComingSoonPage() {
       </section>
 
       <footer className="showcase-footer">
-        <Link className="brand showcase-brand" href="/">
-          <span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span>
+        <Link aria-label="waktunya, beranda" className="brand showcase-brand" href="/">
+          <WaktunyaLogo idPrefix="cs-foot" />
         </Link>
         <Link className="showcase-cta" href="/#buat">Coba buat countdown</Link>
         <span className="showcase-parent">Part of bikinevents.com</span>

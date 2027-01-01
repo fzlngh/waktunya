@@ -4,6 +4,7 @@ import Link from "next/link";
 import { FormEvent, useEffect, useState } from "react";
 import { Timer, apiRequest, formattedDate } from "@/lib/api";
 import ModeToggle from "../../ModeToggle";
+import WaktunyaLogo, { WaktunyaMark } from "../../WaktunyaLogo";
 
 type Parts = { days: number; hours: number; minutes: number; seconds: number };
 function getParts(target: string): Parts {
@@ -60,7 +61,7 @@ export default function CountdownClient({ slug }: { slug: string }) {
     }
   }
 
-  if (error) return <main className="center-state"><span className="brand-mark" aria-hidden="true" /><h1>Countdown tidak ditemukan</h1><p>{error}</p><Link className="button button-dark" href="/">Buat countdown sendiri</Link></main>;
+  if (error) return <main className="center-state"><WaktunyaMark className="state-mark" idPrefix="public-error" /><h1>Countdown tidak ditemukan</h1><p>{error}</p><Link className="button button-dark" href="/">Buat countdown sendiri</Link></main>;
   if (!timer) return <main className="center-state"><span className="loader" />Sedang memuat momen...</main>;
   const ended = parts.days + parts.hours + parts.minutes + parts.seconds === 0;
   const calendarStart = new Date(timer.target_time);
@@ -69,7 +70,7 @@ export default function CountdownClient({ slug }: { slug: string }) {
 
   return (
     <main className={`public-page theme-${timer.theme}`}>
-      <nav className="public-nav"><Link className="brand" href="/"><span className="brand-mark" aria-hidden="true" /> waktunya<span className="brand-dot">.bikinevents.com</span></Link><div className="public-nav-actions"><ModeToggle /><button className="share-button" onClick={copyLink}>{copied ? "Tersalin ✓" : "Bagikan"}</button></div></nav>
+      <nav className="public-nav"><Link aria-label="waktunya, beranda" className="brand" href="/"><WaktunyaLogo idPrefix="public-nav" /></Link><div className="public-nav-actions"><ModeToggle /><button className="share-button" onClick={copyLink}>{copied ? "Tersalin ✓" : "Bagikan"}</button></div></nav>
       <section className="public-content">
         <div className="public-kicker"><span className="live-dot" /> {ended ? "MOMENNYA TIBA" : "SEBUAH MOMEN SEDANG MENDEKAT"}</div>
         <h1>{timer.title}</h1>
@@ -86,7 +87,7 @@ export default function CountdownClient({ slug }: { slug: string }) {
         )}
         {timer.is_pro && <form className="reminder-form" onSubmit={subscribe}><label htmlFor="reminder">Ingatkan aku saat waktunya tiba</label><div><input id="reminder" type="email" placeholder="Alamat email kamu" required value={email} onChange={(e) => setEmail(e.target.value)} /><button className="button button-cream">Ingatkan aku</button></div>{message && <small>{message}</small>}</form>}
         <div className="public-actions"><a className="button button-outline" href={calendarUrl} target="_blank" rel="noreferrer">Tambahkan ke kalender</a><button className="button button-outline" onClick={copyLink}>{copied ? "Tautan tersalin" : "Salin tautan"}</button></div>
-        {!timer.is_pro && <div className="watermark">PART OF <Link href="/">BIKINEVENT.SITE</Link></div>}
+        {!timer.is_pro && <div className="watermark">PART OF <a href="https://bikinevents.com" target="_blank" rel="noreferrer">BIKINEVENTS.COM</a></div>}
       </section>
       <div className="public-bottom">Momen besar terasa lebih dekat saat dihitung bersama.</div>
       <span className="background-star star-a">✳</span><span className="background-star star-b">✳</span>
